@@ -11,7 +11,7 @@ But I'm also...
 🌱 a volunteer campaigning for human rights  
 🌱 a Russian happily living and thriving in France  
 🌱 "just" a mom and wife  
-🌱 in my free time, I enjoy painting portraits, hiking, and mathematical puzzles
+🌱 in my free time, I enjoy painting portraits, hiking, and solving mathematical puzzles
 
 ## 🛠 What I Enjoy Working On
 
